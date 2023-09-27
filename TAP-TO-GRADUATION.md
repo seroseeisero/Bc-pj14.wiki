@@ -54,4 +54,4 @@ Project Machine Learning
 ![](https://media.discordapp.net/attachments/1145707584184135763/1156498691146907648/IMG20230927143404.jpg?ex=651530d6&is=6513df56&hm=d318fc22237397c143ba8d4d3f3204f6aa1d4e6f7d96b20937be968374c70603&=&width=776&height=582)
 
 จากซ้ายไปขวา
-โอ๊ต หน้าที่ Project manager-programer / มิ้งค์ หน้าที่ programer-tester / ป๋อง หน้าที่ Designer-train AI
+ภคิน นิรมิตสีมา 660610782 โอ๊ต หน้าที่ Project manager-programer /สรวิศ หยกเทียมแท้ 660610800 มิ้งค์ หน้าที่ programer-tester /พีรภาส อย่างนะ ป๋อง หน้าที่ Designer-train AI
