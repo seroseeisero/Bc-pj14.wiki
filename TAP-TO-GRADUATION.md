@@ -10,7 +10,7 @@
 ![image](https://github.com/seroseeisero/Bc-pj14/assets/141814539/25d1046d-85f1-4dcb-b0b3-18973e23cd55) 
 สามารถเอาเคอร์เซอร์เมาส์ชี้ไปที่คำอธิบายเพื่อดูคำอธิบายของตัวละครแต่ละตัว
 ![image](https://github.com/seroseeisero/Bc-pj14/assets/141814539/c8eba4db-7956-44a8-b9ad-2f4b280d5495)
-เมื่อได้รับตัวละครแล้ว กด คลิกเพื่อไปต่อ
+เป็นแบบสุ่ม เมื่อได้รับตัวละครแล้ว กด คลิกเพื่อไปต่อ
 ![image](https://github.com/seroseeisero/Bc-pj14/assets/141814539/cfeafc35-b760-4f52-babd-255f50070ae6)
 เมื่อคลิกแล้วจะเป็นหน้าอัพตัวละคร คลิก ไปต่อ เพื่อไปยังหน้าต่อไป
 ![image](https://github.com/seroseeisero/Bc-pj14/assets/141814539/af9a11f1-2457-40e3-b5d8-d4c4513289db)
