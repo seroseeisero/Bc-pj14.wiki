@@ -36,6 +36,8 @@
 
 เมื่อผู้เล่นชนะวิชาสุดท้ายจะเป็นการจบเกม
 
+-Link ไปเกมบน web ของ Scratch3
+https://scratch.mit.edu/projects/892145425
 
-
-
+- Link ให้โหลดไฟล์ Scratch หลังจากเพิ่มส่วนของ Machine Learning
+[https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing](https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing&fbclid=IwAR2TaVYHn1DRUUD9iNZetKDuM86U1foGZIeZiJZbu9NB8Yg4m1UlK1SU1IE)
