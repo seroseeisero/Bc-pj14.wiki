@@ -28,6 +28,8 @@
 
 ให้ผู้เล่นด่านใหม่(วิชาถัดจากวิชาก่อนหน้า)
 
+โดยเงื่อนไขที่ผู้เล่นจะแพ้คือ บอสระดับยากไป(พลังโจมตี,ความแรงคริ ของผู้เล่นไม่เพียงพอ)ทำให้ต้องโจมตีเกิน 20 ครั้ง (บอสทุกตัวต้องทำการตีให้ไปเกิน 20 คร้ัง)
+
 ถ้าหากผู้เล่นแพ้จากด่านใหม่ให้ผู้เล่นกลับไปเล่นวิชาก่อนหน้าเพื่อสะสมเงินในวิชาที่ผู้เล่นสามารถชนะได้
 
 เมื่อผู้เล่นได้รับเงินแล้วให้นำมาอัพเกรดในหน้าอัพเกรดตัวละครโดยจะมี อัพเกรดพลังดจมตี และความแรงคริติคอล 
@@ -39,5 +41,9 @@
 -Link ไปเกมบน web ของ Scratch3
 https://scratch.mit.edu/projects/892145425
 
+Project Machine Learning
+โครงงานscrach โดยนำประยุกต์ไปใช้กับ machine learning
+โดยการใช้ https://teachablemachine.withgoogle.com/train/
+   ใช้การโปรเจกเสียงกับเกม โดยให้พูดคำว่า ตี แทนการกดคลิกที่ตัวละคร
 - Link ให้โหลดไฟล์ Scratch หลังจากเพิ่มส่วนของ Machine Learning
 [https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing](https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing&fbclid=IwAR2TaVYHn1DRUUD9iNZetKDuM86U1foGZIeZiJZbu9NB8Yg4m1UlK1SU1IE)
