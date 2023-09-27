@@ -49,7 +49,7 @@ Project Machine Learning
 [https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing](https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing&fbclid=IwAR2TaVYHn1DRUUD9iNZetKDuM86U1foGZIeZiJZbu9NB8Yg4m1UlK1SU1IE)
 
 คลิปสอนการเล่นโดยใช้ Machine Learning
--
+- https://drive.google.com/file/d/114wpixMRVv4K4G_O7K1mgQS1PHxs4V6c/view?usp=sharing
 
 ![](https://media.discordapp.net/attachments/1145707584184135763/1156498691146907648/IMG20230927143404.jpg?ex=651530d6&is=6513df56&hm=d318fc22237397c143ba8d4d3f3204f6aa1d4e6f7d96b20937be968374c70603&=&width=776&height=582)
 
