@@ -39,10 +39,12 @@
 
 เมื่อผู้เล่นชนะวิชาสุดท้ายจะเป็นการจบเกม
 
--Link ไปเกมบน web ของ Scratch3
+Link ไปเกมบน web ของ Scratch3
+-
 https://scratch.mit.edu/projects/892145425
 
 Project Machine Learning
+-
 โครงงานscrach โดยนำประยุกต์ไปใช้กับ machine learning
 โดยการใช้ https://teachablemachine.withgoogle.com/train/
    ใช้การโปรเจกเสียงกับเกม โดยให้พูดคำว่า ตี แทนการกดคลิกที่ตัวละคร
@@ -50,6 +52,7 @@ Project Machine Learning
 [https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing](https://drive.google.com/file/d/110FovRSUqHmafp6-bknqy90TK0vOq06f/view?usp=sharing&fbclid=IwAR2TaVYHn1DRUUD9iNZetKDuM86U1foGZIeZiJZbu9NB8Yg4m1UlK1SU1IE)
 
 คลิปสอนการเล่นโดยใช้ Machine Learning
+-
 - https://drive.google.com/file/d/114wpixMRVv4K4G_O7K1mgQS1PHxs4V6c/view?usp=sharing
 
 สมาชิกในกลุ่ม
