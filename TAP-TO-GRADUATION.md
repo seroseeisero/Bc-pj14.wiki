@@ -2,6 +2,7 @@
 ![image](https://github.com/seroseeisero/Bc-pj14/assets/141814539/f8a47af7-8305-4217-b383-2a5174f39abf)
 
 รูปแบบการเล่น
+-
 เริ่มต้นโดยการกดธงเขียว
 ![image](https://github.com/seroseeisero/Bc-pj14/assets/141814539/1bc0862e-b160-4b96-850f-ad0fe51113e3)
 เมื่อกดแล้ว กดปุ่ม Play เพื่อเข้าไปในหน้าเลือกตัวละคร
